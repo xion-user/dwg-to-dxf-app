@@ -1,0 +1,43 @@
+node_modules
+
+# OneDrive company folder - too many files to track
+# (Python Development scripts are explicitly un-ignored below)
+OneDrive - Ampyr Renewable Energy Resources Three Pvt Ltd/
+!OneDrive - Ampyr Renewable Energy Resources Three Pvt Ltd/Python Development/
+!OneDrive - Ampyr Renewable Energy Resources Three Pvt Ltd/Python Development/*.py
+
+# System directories
+AppData/
+anaconda3/
+miniconda3/
+anaconda_projects/
+python_foundation/
+python_project/
+grassdata/
+renewable-gis-dashboard/
+*.log
+ntuser.dat*
+ntuser.ini
+
+Application Data/
+Cookies/
+Local Settings/
+My Documents/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+Documents/
+Downloads/
+Desktop/
+Music/
+Pictures/
+Videos/
+Links/
+Favorites/
+Contacts/
+Searches/
+Saved Games/
+3D Objects/
